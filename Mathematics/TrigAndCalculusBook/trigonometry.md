@@ -181,7 +181,7 @@ Since an angle in radians is based on multiples of the radius, and the circumfer
 >
 > **Another Method.**
 >
->     If the angle is positive, then divide the angle by $360^\circ$. The remainder will be a coterminal angle between $0^\circ$ and $360^\circ$. If the given angle is negative, divide the angle by $360^\circ$. The remainder gives a negative coterminal angle between $-360^\circ$ and $0^\circ$. Finally, add $360^\circ$ to this angle to get a coterminal angle between $0^\circ$ and $360^\circ$.
+> If the angle is positive, then divide the angle by $360^\circ$. The remainder will be a coterminal angle between $0^\circ$ and $360^\circ$. If the given angle is negative, divide the angle by $360^\circ$. The remainder gives a negative coterminal angle between $-360^\circ$ and $0^\circ$. Finally, add $360^\circ$ to this angle to get a coterminal angle between $0^\circ$ and $360^\circ$.
 >
 >
 > 2.  For $-75^\circ$:
@@ -1856,7 +1856,7 @@ Continuing with this approach to derive the phase shifts is complicated and not 
 >
 > - Step: $$\text{Step} = \frac{\text{Period}}{4} = \frac{6\pi}{4} = \frac{3\pi}{2}$$
 >
-> <!-- -->
+> [//]: # (separator)
 >
 > - Domain:
 >
@@ -1958,7 +1958,7 @@ Continuing with this approach to derive the phase shifts is complicated and not 
 > [!SOLUTION]
 > - The amplitude is $|-3| = 3$ (inverted).
 >
-> <!-- -->
+> [//]: # (separator)
 >
 > - The period is given by: $$\frac{2\pi}{b} = \frac{2\pi}{4} = \frac{\pi}{2}$$
 >
@@ -2106,7 +2106,7 @@ In Exercises 17 to 22, calculate the arc lengths and sector areas with the follo
 
 22. $\theta = 1^{\circ}$ $r = 117$ cm
 
-<!-- -->
+[//]: # (separator)
 
 23. A sector has a perimeter of 2 cm, radius of length $r$ and angle $\theta$ radians.
 
@@ -2286,7 +2286,7 @@ In Exercises 80 to 94, use the Sum and Difference Identities to find the exact v
 
 94. $\sec\left(-\frac{\pi}{12}\right)$
 
-<!-- -->
+[//]: # (separator)
 
 95. If $\alpha$ is a Quadrant IV angle with $\cos(\alpha) = \frac{\sqrt{5}}{5}$, and $\sin(\beta) = \frac{\sqrt{10}}{10}$ where $\frac{\pi}{2} < \beta < \pi$, find
 

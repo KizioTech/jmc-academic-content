@@ -1,0 +1,15 @@
+# Site build settings for JMC Academics (see jmc-academics/docs/build-output.md).
+# base_url is the placeholder test origin until the real domain is ready at cutover.
+base_url = "https://example.org"
+site_name = "JMC Academics"
+math_engine = "katex"
+page_budget_kb = 100
+image_budget_kb = 200
+css_budget_kb = 30
+js_budget_kb = 30
+katex_css_budget_kb = 30
+katex_font_budget_kb = 30
+katex_fonts_total_budget_kb = 300
+svg_budget_kb = 110
+max_image_width = 1600
+source_url = "https://github.com/KizioTech/jmc-academics"

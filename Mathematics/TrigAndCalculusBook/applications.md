@@ -1540,7 +1540,7 @@ Exercises 1 to 8: find the equation of the tangent line to each curve at the giv
 
 8.  $y = \cos 2x$ at $x = \dfrac{\pi}{4}$
 
-<!-- -->
+[//]: # (separator)
 
 9.  Find all points on the curve $y = x^3 - 3x$ where the tangent line is horizontal.
 
@@ -1572,7 +1572,7 @@ Exercises 17 to 22: find the equations of the normal lines to each curve at the 
 
 22. $f(x) = \ln(2x)$ at $x = \dfrac{1}{2}$
 
-<!-- -->
+[//]: # (separator)
 
 23. For the curve $y = x^2 - 4x$, find the equations of both the tangent and normal lines at the point $(3,\,-3)$.
 
@@ -1594,7 +1594,7 @@ Exercises 17 to 22: find the equations of the normal lines to each curve at the 
 
 30. The curve $y = ax^3 + bx$ has a tangent line of gradient $3$ at the origin and a normal line at $x = 1$ that passes through the point $\left(1,\, -\tfrac{1}{4}\right)$. Find $a$ and $b$.
 
-<!-- -->
+[//]: # (separator)
 
 31. The radius of a circle is increasing at a rate of $4$ cm/s.
 
@@ -1652,7 +1652,7 @@ Exercises 46 to 51: determine the intervals on which each function is increasing
 
 51. $f(x) = x^2 \ln x, \quad x > 0$
 
-<!-- -->
+[//]: # (separator)
 
 52. Show that $f(x) = x^3 + 3x - 2$ is increasing on all of $\mathbb{R}$.
 
@@ -1676,7 +1676,7 @@ Exercises 56 to 61: find all critical points of each function.
 
 61. $f(x) = x^2(x - 1)^{2/3}$
 
-<!-- -->
+[//]: # (separator)
 
 62. $f(x) = |\sin x|$
 
@@ -1700,7 +1700,7 @@ Exercises 66 to 71: Find the absolute maximum and absolute minimum values of eac
 
 71. $f(x) = xe^{-x}$ on $[-1, 3]$
 
-<!-- -->
+[//]: # (separator)
 
 72. A continuous function $f$ is defined on $[-3, 5]$. Its derivative satisfies $f'(x) < 0$ on $(-3, 1)$ and $f'(x) > 0$ on $(1, 5)$, with $f(-3) = 2$, $f(1) = -4$, and $f(5) = 6$. Identify the absolute maximum and minimum of $f$ on $[-3, 5]$.
 
@@ -1724,7 +1724,7 @@ Exercises 76 to 81: Use the first derivative test to classify each critical poin
 
 81. $f(x) = x^{2/3}(x - 4)$
 
-<!-- -->
+[//]: # (separator)
 
 82. Given $f'(x) = x^2(x-3)^3(x+1)$, determine the nature of each critical point of $f$ without computing $f(x)$ explicitly.
 
@@ -1748,7 +1748,7 @@ Exercises 86 to 91: determine the intervals on which each function is concave up
 
 91. $\displaystyle f(x) = \frac{x^3 - 1}{x^2 + 1}$
 
-<!-- -->
+[//]: # (separator)
 
 92. Find a cubic polynomial $f(x) = ax^3 + bx^2 + cx + d$ that has a point of inflection at $(1, 2)$ and passes through the origin with gradient $3$.
 
@@ -1772,7 +1772,7 @@ Exercises 96 to 101: Use the second derivative test to classify each critical po
 
 101. $f(x) = x^2 e^{-x}$
 
-<!-- -->
+[//]: # (separator)
 
 102. A function $f$ satisfies $f'(c) = 0$ and $f''(c) = 0$. Give two distinct examples — one where $c$ is a local extremum and one where it is not — to show that the second derivative test is genuinely inconclusive in this case.
 
@@ -1796,7 +1796,7 @@ Exercises 106 to 111: identify all vertical, horizontal, and oblique asymptotes 
 
 111. $\displaystyle f(x) = \frac{x^3}{x^2 + 2x - 8}$
 
-<!-- -->
+[//]: # (separator)
 
 112. Show that $y = 2x - 1$ is an oblique asymptote to $f(x) = \dfrac{2x^3 - x^2 + x + 1}{x^2 + 1}$ by computing $\displaystyle\lim_{x \to \pm\infty}\bigl[f(x) - (2x - 1)\bigr]$.
 
@@ -1828,7 +1828,7 @@ Exercises 116 to 125: use the full curve-sketching procedure (domain, intercepts
 
 125. $f(x) = x^{2/3}(6 - x)^{1/3}$
 
-<!-- -->
+[//]: # (separator)
 
 126. For $f(x) = x^3(x-4)^2$, carry out the full curve-sketching analysis. In particular, determine all local extrema, inflexion points, and end behaviour, and confirm your conclusions by producing a clearly labelled sketch.
 
@@ -1860,7 +1860,7 @@ Exercises 127 to 134: identify the indeterminate form (if any) produced by direc
 
 134. $\displaystyle\lim_{x \to \infty} x^{1/x}$
 
-<!-- -->
+[//]: # (separator)
 
 135. Explain why $\dfrac{1}{0}$ is not an indeterminate form, whereas $\dfrac{0}{0}$ is. Support your answer with two examples of $\dfrac{0}{0}$ limits that yield different finite values.
 
@@ -1904,7 +1904,7 @@ Exercises 137 to 148: use l’Hôpital’s Rule to evaluate each limit. Verify t
 
 148. $\displaystyle\lim_{x \to -\infty} \frac{\ln|x|}{x^2}$
 
-<!-- -->
+[//]: # (separator)
 
 149. Apply l’Hôpital’s Rule as many times as necessary to evaluate $$\lim_{x \to 0} \frac{e^x - 1 - x - \tfrac{1}{2}x^2}{x^3}.$$
 
@@ -1930,7 +1930,7 @@ Exercises 152 to 159: each limit produces the indeterminate form $0 \cdot \infty
 
 159. $\displaystyle\lim_{t \to \infty} t\ln\!\left(1 + \frac{3}{t}\right)$
 
-<!-- -->
+[//]: # (separator)
 
 160. For the limit $\displaystyle\lim_{x \to 0^+} x^2\ln(4x^2)$, demonstrate that writing the product as $\dfrac{\ln(4x^2)}{1/x^2}$ and writing it as $\dfrac{x^2}{1/\ln(4x^2)}$ lead to the same answer, but that one arrangement is significantly more efficient.
 
@@ -1954,7 +1954,7 @@ Exercises 162 to 169: each limit produces the indeterminate form $\infty - \inft
 
 169. $\displaystyle\lim_{x \to 0}\left(\csc x - \frac{1}{x}\right)$
 
-<!-- -->
+[//]: # (separator)
 
 170. Show that $\displaystyle\lim_{x \to \infty}\left(\sqrt{x^2 + bx} - x\right) = \dfrac{b}{2}$ for any constant $b$.
 
@@ -1982,7 +1982,7 @@ Exercises 172 to 181: each limit involves an exponential indeterminate form. Tak
 
 181. $\displaystyle\lim_{x \to \infty}(e^x + x)^{1/x}$
 
-<!-- -->
+[//]: # (separator)
 
 182. Verify that $\displaystyle\lim_{x \to \infty}\left(\frac{a^{1/x} + b^{1/x}}{2}\right)^{\!x} = \sqrt{ab}$ for $a, b > 0$ by carrying out the full l’Hôpital’s Rule argument.
 
@@ -2012,7 +2012,7 @@ Exercises 187 to 192: given each position function $s(t)$, find the velocity fun
 
 192. $s(t) = \sqrt{t^2 + 4}$
 
-<!-- -->
+[//]: # (separator)
 
 193. For $s(t) = t^3 - 6t^2 + 9t - 4$, $t \geq 0$:
 
@@ -2078,7 +2078,7 @@ Exercises 207 to 212: find the area of the region bounded by the given curves.
 
 212. $x = y^2$ and $x = 2 - y^2$
 
-<!-- -->
+[//]: # (separator)
 
 213. Find the area enclosed by $y = x^3 - x$ and the $x$-axis.
 
@@ -2114,7 +2114,7 @@ Exercises 225 to 230: use the disc or washer method to find the volume of the so
 
 230. $y = e^x$ on $[0, 1]$
 
-<!-- -->
+[//]: # (separator)
 
 231. Find the volume formed by revolving $y = \sqrt{x}$ about the $y$-axis by expressing the curve as $x = y^2$ and applying the disc formula in $y$.
 
@@ -2146,7 +2146,7 @@ Exercises 237 to 242: use the shell method to find the volume of each solid.
 
 242. $y = e^x$ on $[0, 1]$, about the $y$-axis
 
-<!-- -->
+[//]: # (separator)
 
 243. Use both the shell method and the washer method to find the volume of the solid formed by revolving the region bounded by $y = x^2$, $x = 2$, and $y = 0$ about the $y$-axis. Confirm the results agree.
 
@@ -2182,7 +2182,7 @@ Exercises 255 to 260: find the arc length of each curve on the given interval.
 
 260. $f(x) = \cosh x$ on $[0, \ln 2]$
 
-<!-- -->
+[//]: # (separator)
 
 261. Find the arc length of $f(x) = \dfrac{x^2}{4} - \dfrac{\ln x}{2}$ on $[1, e]$.
 
@@ -2214,7 +2214,7 @@ Exercises 269 to 274: find the surface area of the solid formed by revolving eac
 
 274. $f(x) = x^2$ on $[0, 1]$, about $x$-axis
 
-<!-- -->
+[//]: # (separator)
 
 275. Verify by integration that revolving $f(x) = r$ (constant) on $[0, h]$ about the $x$-axis gives a lateral surface area of $S = 2\pi rh$.
 

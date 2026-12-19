@@ -1884,7 +1884,7 @@ In exercises 65 - 69, find the value(s) of $k$ that makes each function continuo
             x+ 1, & \text{if } 3 < x \leq 10
         \end{cases}$
 
-<!-- -->
+[//]: # (separator)
 
 70. Consider the graph (the figure) of the function $y = f(x)$ shown in the following graph.
 
@@ -1945,7 +1945,7 @@ In exercises 85 – 92, Use the squeeze theorem to evaluate the given limits
 91. $\displaystyle\lim_{x \to 0}
         \frac{\tan 3x}{\sin 5x}$.
 
-<!-- -->
+[//]: # (separator)
 
 92. Given that $3x \leq g(x) \leq x^3 + 2$ for all $x$ near $x = 1$, find $\displaystyle\lim_{x \to 1} g(x)$.
 

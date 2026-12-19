@@ -1627,7 +1627,7 @@ For problems 22 – 34 evaluate the given integral.
 
 37. $\displaystyle \int \frac{1}{\sqrt{4 - 9w^2}} \, dw$
 
-<!-- -->
+[//]: # (separator)
 
 38. Evaluate each of the following integrals.
 
@@ -1775,7 +1775,7 @@ Determine if each of the following integrals converge or diverge. If the integra
 
 101. $\displaystyle \int_{-\infty}^{0} \frac{e^{\frac{1}{x}}}{x^2} \, dx$
 
-<!-- -->
+[//]: # (separator)
 
 102. $\displaystyle \int \frac{dx}{\sqrt{9 - x^2}}$
 

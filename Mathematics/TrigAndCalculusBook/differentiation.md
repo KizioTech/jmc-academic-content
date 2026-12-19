@@ -3717,7 +3717,7 @@ In Exercises 136–30 find $f'(x)$ if $f(x)$ equals the given expression.
 
 151. $(1 + \cosh x)(1 - \cosh x)$
 
-<!-- -->
+[//]: # (separator)
 
 152. Find $y'$ if $\cosh y = ye^x$.
 

@@ -60,7 +60,7 @@ order: 6
 
 22. $38.025\pi \text{ units}^2$
 
-<!-- -->
+[//]: # (separator)
 
 80. $\cos(75^\circ) = \frac{\sqrt{6} - \sqrt{2}}{4}$
 
@@ -92,7 +92,7 @@ order: 6
 
 94. $\sec\left(-\frac{\pi}{12}\right) = \sqrt{6} - \sqrt{2}$
 
-<!-- -->
+[//]: # (separator)
 
 95. 1.  $\cos(\alpha + \beta) = -\frac{\sqrt{2}}{10}$
 
@@ -130,7 +130,7 @@ order: 6
 
     3.  $\cot(\alpha + \beta) = \frac{117}{44}$
 
-<!-- -->
+[//]: # (separator)
 
 111. $\cos(75^\circ) = \frac{\sqrt{6} - \sqrt{2}}{4}$
 
@@ -152,7 +152,7 @@ order: 6
 
 120. $\tan\left(\frac{7\pi}{8}\right) = 1 - \sqrt{2}$
 
-<!-- -->
+[//]: # (separator)
 
 135. $y = 3\sin(x)$  
 
@@ -571,19 +571,19 @@ order: 6
 
 32. $f'(x) = \dfrac{6x - 5}{7}$
 
-<!-- -->
+[//]: # (separator)
 
 33. $y' = \dfrac{3(1 - 2x)}{x^4}$
 
 34. $y' = -\dfrac{2(x^2 + 2)}{x^5}$
 
-<!-- -->
+[//]: # (separator)
 
 35. $y' = 120x - 49$
 
 36. $y' = 120x^2 - 144x$
 
-<!-- -->
+[//]: # (separator)
 
 38. $f'(x) = 17(x^3 + 2x)^{16}(3x^2 + 2)$
 
@@ -613,7 +613,7 @@ order: 6
 
 51. $H'(x) = 0$
 
-<!-- -->
+[//]: # (separator)
 
 52. $f'(x)= -4\sin x + 2\cos x$
 
@@ -657,7 +657,7 @@ order: 6
 
 72. $\frac{dy}{dx}= 3(x^2+x)^2(2x+1)\sin^5 x+5(x^2+x)^3\sin^4 x\cos x$
 
-<!-- -->
+[//]: # (separator)
 
 73. $\frac{dy}{dx} = -\dfrac{8x}{y}$
 
@@ -681,7 +681,7 @@ order: 6
 
 83. $\frac{dy}{dx} = \dfrac{\cos y}{2y + x\sin y}$
 
-<!-- -->
+[//]: # (separator)
 
 84. $\frac{dy}{dx} = \sqrt{1+x^2} + \frac{x^2}{\sqrt{1+x^2}}$
 
@@ -707,7 +707,7 @@ order: 6
 
 95. $\frac{dy}{dx} = (x^2+3)^{3/2}(3x-4)^{5/3}\sqrt{x}\left(\frac{3x}{x^2+3} + \frac{5}{3x-4} + \frac{1}{2x}\right)$
 
-<!-- -->
+[//]: # (separator)
 
 96. $\dfrac{3}{1+(3x-5)^2}$
 
@@ -757,13 +757,13 @@ order: 6
 
 119. $\dfrac{4(\tan^{-1} 4x)^{\tan^{-1} 4x}(1 + \ln(\tan^{-1} 4x))}{1+16x^2}$
 
-<!-- -->
+[//]: # (separator)
 
 120. $\frac{dy}{dx} = \dfrac{(2x + \sin^{-1} y - ye^x)\sqrt{1-y^2}}{e^x\sqrt{1-y^2} - x}$
 
 121. $\frac{dy}{dx} = \dfrac{xy + y^2 - 1 - x^2y^2}{1 + x^2y^2 - x^2 - xy}$
 
-<!-- -->
+[//]: # (separator)
 
 136. $f'(x) = 5\cosh 5x$
 
@@ -1043,7 +1043,7 @@ order: 6
 
 8.  $\displaystyle y = -2x + \frac{\pi}{2}$
 
-<!-- -->
+[//]: # (separator)
 
 1.  $(-1,\,2)$ and $(1,\,-2)$
 
@@ -1059,7 +1059,7 @@ order: 6
 
 7.  No real solution
 
-<!-- -->
+[//]: # (separator)
 
 1.  $\displaystyle y = -\frac{1}{5}x + \frac{21}{5}$
 
@@ -1073,7 +1073,7 @@ order: 6
 
 6.  $\displaystyle y = -\frac{1}{2}x + \frac{1}{4}$
 
-<!-- -->
+[//]: # (separator)
 
 1.  Tangent: $y = 2x - 9$;Normal: $\displaystyle y = -\frac{1}{2}x - \frac{3}{2}$
 
@@ -1089,7 +1089,7 @@ order: 6
 
 7.  $a = -1,\quad b = 3$
 
-<!-- -->
+[//]: # (separator)
 
 1.  \(a\) $56\pi$ cm$^2$/s (b) $8\pi$ cm/s
 
@@ -1121,7 +1121,7 @@ order: 6
 
 15. $\dfrac{12\sqrt{10}}{5}$ ft/s
 
-<!-- -->
+[//]: # (separator)
 
 1.  Increasing on $(3,\infty)$;Decreasing on $(-\infty,3)$
 
@@ -1141,7 +1141,7 @@ order: 6
 
 9.  Increasing on $(-2,\infty)$;Decreasing on $(-\infty,-2)$
 
-<!-- -->
+[//]: # (separator)
 
 1.  $x = 0,\; x = -\sqrt{2},\; x = \sqrt{2}$
 
@@ -1161,7 +1161,7 @@ order: 6
 
 9.  $a = -4,\quad b = 5$
 
-<!-- -->
+[//]: # (separator)
 
 1.  Absolute maximum: $1$ at $x=0$;Absolute minimum: $-31$ at $x=4$
 
@@ -1175,7 +1175,7 @@ order: 6
 
 6.  Absolute maximum: $e^{-1}$ at $x=1$;Absolute minimum: $-e$ at $x=-1$
 
-<!-- -->
+[//]: # (separator)
 
 1.  Absolute maximum: $6$ at $x=5$;Absolute minimum: $-4$ at $x=1$
 
@@ -1185,7 +1185,7 @@ order: 6
 
 4.  $a = -8,\; b = 12$;Local minimum value: $0$ at $x = 0$
 
-<!-- -->
+[//]: # (separator)
 
 1.  Local minimum at $x = 2$
 
@@ -1205,7 +1205,7 @@ order: 6
 
 9.  Local minima at $x = \pm2$ (value $0$);Local maximum at $x = 0$ (value $4$); $f'$ does not exist at $x = \pm2$
 
-<!-- -->
+[//]: # (separator)
 
 1.  Concave down on $(-\infty,\infty)$;No inflection points
 
@@ -1225,7 +1225,7 @@ order: 6
 
 9.  Inflection points at $x = 0,\;\pm1$; Concave down on $(-\infty,-1)\cup(0,1)$; Concave up on $(-1,0)\cup(1,\infty)$
 
-<!-- -->
+[//]: # (separator)
 
 1.  Local maximum at $x = 1$;Local minimum at $x = 3$
 
@@ -1245,7 +1245,7 @@ order: 6
 
 9.  $k = 2$
 
-<!-- -->
+[//]: # (separator)
 
 1.  No vertical or oblique asymptotes;No horizontal asymptotes
 
@@ -1265,7 +1265,7 @@ order: 6
 
 9.  One example: $\displaystyle f(x) = \frac{2}{x - 2}$
 
-<!-- -->
+[//]: # (separator)
 
 1.  $f(x)=x^3-3x^2-9x+2$: Local max at $(-1,7)$, local min at $(3,-25)$; inflection at $(1,-9)$
 
@@ -1289,7 +1289,7 @@ order: 6
 
 11. $f(x)=x^3(x-4)^2$: Zeros at $x=0$ (mult. 3) and $x=4$ (mult. 2); local max at $x=\tfrac{12}{5}$ (value $\tfrac{110592}{3125}\approx 35.4$); local min at $x=4$ (value $0$); inflection points at $x=0$ and $x=\tfrac{8}{5}$
 
-<!-- -->
+[//]: # (separator)
 
 1.  $\dfrac{0}{0}$
 
@@ -1319,7 +1319,7 @@ order: 6
 
     6.  $1^{\infty}$ (indeterminate)
 
-<!-- -->
+[//]: # (separator)
 
 1.  $6$
 
@@ -1349,7 +1349,7 @@ order: 6
 
 14. $\dfrac{n^2 - m^2}{2}$
 
-<!-- -->
+[//]: # (separator)
 
 1.  $0$
 
@@ -1369,7 +1369,7 @@ order: 6
 
 9.  $0$
 
-<!-- -->
+[//]: # (separator)
 
 1.  $0$
 
@@ -1389,7 +1389,7 @@ order: 6
 
 9.  $-\dfrac{1}{3}$
 
-<!-- -->
+[//]: # (separator)
 
 1.  $1$
 
@@ -1417,7 +1417,7 @@ order: 6
 
 13. $1$
 
-<!-- -->
+[//]: # (separator)
 
 1.  $v(t) = 6t - 12$;$a(t) = 6$
 
@@ -1431,7 +1431,7 @@ order: 6
 
 6.  $\displaystyle v(t) = \frac{t}{\sqrt{t^2+4}}$; $\displaystyle a(t) = \frac{4}{(t^2+4)^{3/2}}$
 
-<!-- -->
+[//]: # (separator)
 
 1.  1.  At rest at $t = 1$ and $t = 3$
 
@@ -1481,7 +1481,7 @@ order: 6
 
 12. $a = -6,\quad b = 9$;Total distance between $t=1$ and $t=3$: $4$ units
 
-<!-- -->
+[//]: # (separator)
 
 1.  $\dfrac{9}{2}$
 
@@ -1515,7 +1515,7 @@ order: 6
 
 16. $6$
 
-<!-- -->
+[//]: # (separator)
 
 1.  $\dfrac{32\pi}{5}$
 
@@ -1539,7 +1539,7 @@ order: 6
 
 11. $\dfrac{\pi}{6}$
 
-<!-- -->
+[//]: # (separator)
 
 1.  $\dfrac{64\pi}{5}$
 
@@ -1571,7 +1571,7 @@ order: 6
 
 15. $\pi\!\left(\sinh 2 + 2\right)\!\cdot\dfrac{1}{2}$
 
-<!-- -->
+[//]: # (separator)
 
 1.  $\dfrac{4\sqrt{2}-2}{3}$
 
@@ -1599,7 +1599,7 @@ order: 6
 
 13. $\dfrac{123}{32}$
 
-<!-- -->
+[//]: # (separator)
 
 1.  $\dfrac{\pi}{6}\!\left(17\sqrt{17}-1\right)$
 
