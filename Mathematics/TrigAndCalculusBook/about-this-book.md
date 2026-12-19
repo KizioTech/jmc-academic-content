@@ -12,7 +12,11 @@ status: draft
 language: en
 description: Preface, dedication and acknowledgements for Worked Examples for Trigonometry and Elementary Calculus.
 order: 0
+related:
+  - mathematics.trigonometry.trigonometry-and-elementary-calculus
 ---
+
+*This note is part of [Trigonometry and Elementary Calculus with Worked Examples](trigonometry-and-elementary-calculus.md).*
 
 ## Preface
 

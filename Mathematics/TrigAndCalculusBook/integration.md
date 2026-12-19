@@ -12,7 +12,11 @@ status: draft
 language: en
 description: Antiderivatives, definite integrals and techniques of integration, with fully worked examples.
 order: 4
+related:
+  - mathematics.trigonometry.trigonometry-and-elementary-calculus
 ---
+
+*This chapter is part of [Trigonometry and Elementary Calculus with Worked Examples](trigonometry-and-elementary-calculus.md).*
 
 ## Introduction
 

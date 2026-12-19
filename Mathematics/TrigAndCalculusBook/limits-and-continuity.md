@@ -12,7 +12,11 @@ status: draft
 language: en
 description: Limits, limits of trigonometric functions, infinite limits, continuity, the epsilon-delta definition and the squeeze theorem.
 order: 2
+related:
+  - mathematics.trigonometry.trigonometry-and-elementary-calculus
 ---
+
+*This chapter is part of [Trigonometry and Elementary Calculus with Worked Examples](trigonometry-and-elementary-calculus.md).*
 
 ## Introduction
 

@@ -12,7 +12,11 @@ status: draft
 language: en
 description: A reference sheet of the important trigonometric and calculus formulae used in the book.
 order: 7
+related:
+  - mathematics.trigonometry.trigonometry-and-elementary-calculus
 ---
+
+*This note is part of [Trigonometry and Elementary Calculus with Worked Examples](trigonometry-and-elementary-calculus.md).*
 
 ## Fundamental Trigonometric Identities
 

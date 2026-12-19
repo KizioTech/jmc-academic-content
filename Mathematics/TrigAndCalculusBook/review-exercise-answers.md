@@ -12,7 +12,11 @@ status: draft
 language: en
 description: Review exercises for every chapter, with answers.
 order: 6
+related:
+  - mathematics.trigonometry.trigonometry-and-elementary-calculus
 ---
+
+*This note is part of [Trigonometry and Elementary Calculus with Worked Examples](trigonometry-and-elementary-calculus.md).*
 
 ## Trigonometry Review Exercises
 

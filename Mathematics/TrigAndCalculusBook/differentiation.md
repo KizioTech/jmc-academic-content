@@ -12,7 +12,11 @@ status: draft
 language: en
 description: The derivative, its properties and techniques of differentiation, with fully worked examples.
 order: 3
+related:
+  - mathematics.trigonometry.trigonometry-and-elementary-calculus
 ---
+
+*This chapter is part of [Trigonometry and Elementary Calculus with Worked Examples](trigonometry-and-elementary-calculus.md).*
 
 ## Introduction
 

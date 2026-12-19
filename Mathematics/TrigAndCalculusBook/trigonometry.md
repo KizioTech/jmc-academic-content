@@ -12,7 +12,11 @@ status: draft
 language: en
 description: Angles, trigonometric functions and their graphs, with core ideas and fully worked examples.
 order: 1
+related:
+  - mathematics.trigonometry.trigonometry-and-elementary-calculus
 ---
+
+*This chapter is part of [Trigonometry and Elementary Calculus with Worked Examples](trigonometry-and-elementary-calculus.md).*
 
 ## Introduction
 
