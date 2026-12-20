@@ -1,6 +1,6 @@
 ---
 id: mathematics.trigonometry.trigonometry-and-elementary-calculus
-title: Trigonometry and Elementary Calculus with Worked Examples
+title: "Trigonometry and Elementary Calculus with Worked Examples"
 subject: mathematics
 topic: trigonometry
 resource_type: notes
@@ -8,17 +8,32 @@ academic_level: undergraduate
 author:
   name: Josophat Makawa & Wonderful Nyasa
   type: editorial
-status: draft
+status: published
 language: en
 description: "Overview of the book, with chapters on trigonometry, limits and continuity, differentiation, integration and applications, plus a formula reference and answers to the review exercises."
-order: 0
+order: 1
 related:
   - mathematics.trigonometry.about-this-book
   - mathematics.trigonometry.trigonometry
+  - mathematics.trigonometry.trigonometry-functions-and-equations
+  - mathematics.trigonometry.trigonometry-compound-angle-formulae
+  - mathematics.trigonometry.trigonometry-graphs-and-review
   - mathematics.calculus.limits-and-continuity
+  - mathematics.calculus.limits-involving-infinity-and-continuity
+  - mathematics.calculus.limits-formal-definition-squeeze-and-review
   - mathematics.calculus.differentiation
+  - mathematics.calculus.differentiation-techniques
+  - mathematics.calculus.differentiation-exponential-and-implicit
+  - mathematics.calculus.differentiation-logarithmic-and-inverse-trig
+  - mathematics.calculus.differentiation-hyperbolic-and-higher-order
   - mathematics.calculus.integration
+  - mathematics.calculus.integration-exponential-logarithmic-and-trigonometric
+  - mathematics.calculus.integration-inverse-trigonometric-and-hyperbolic
+  - mathematics.calculus.integration-numerical-improper-and-review
   - mathematics.calculus.applications
+  - mathematics.calculus.applications-indeterminate-forms-and-kinematics
+  - mathematics.calculus.applications-volumes-and-arc-length
+  - mathematics.calculus.applications-summary-and-review
   - mathematics.calculus.important-formulae
   - mathematics.calculus.review-exercise-answers
   - mathematics.calculus.transcendental-functions

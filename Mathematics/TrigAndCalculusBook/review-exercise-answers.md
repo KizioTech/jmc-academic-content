@@ -8,10 +8,10 @@ academic_level: undergraduate
 author:
   name: Josophat Makawa & Wonderful Nyasa
   type: editorial
-status: draft
+status: published
 language: en
 description: Review exercises for every chapter, with answers.
-order: 6
+order: 26
 related:
   - mathematics.trigonometry.trigonometry-and-elementary-calculus
 ---
@@ -340,7 +340,7 @@ related:
 
      ![NOTE:](../../resources/images/fig-108.svg)
 
-**NOTE:** All the equivalences used in graphing different functions were found using the negative angle properties from the result in [Trigonometric Equations](trigonometry.md#trigonometric-equations)
+**NOTE:** All the equivalences used in graphing different functions were found using the negative angle properties from the result in [Trigonometric Equations](trigonometry-functions-and-equations.md#trigonometric-equations)
 
 ## Limits and Continuity Review Exercises
 
@@ -723,7 +723,7 @@ related:
 
 100. $-e^{-x}\arcsec\, e^{-x} - \dfrac{1}{\sqrt{e^{-2x}-1}}$
 
-101. $\dfrac{1}{2|x|\sqrt{9x^2-1}\sqrt{\arcsec, 3x}}$
+101. $\dfrac{1}{2|x|\sqrt{9x^2-1}\sqrt{\arcsec\, 3x}}$
 
 102. $2x\arctan x^2 + \dfrac{2x^3}{1+x^4}$
 

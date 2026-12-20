@@ -1,0 +1,45 @@
+# Validates the content repository and checks published and draft builds on every
+# push and pull request. The `jmc` tool is built from KizioTech/jmc-academics,
+# including its Node/KaTeX maths dependencies.
+# Action major versions checked 20 December 2026; review them before relying on them.
+name: validate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out content repository
+        uses: actions/checkout@v7
+      - name: Check out jmc toolchain
+        uses: actions/checkout@v7
+        with:
+          repository: KizioTech/jmc-academics
+          path: .jmc-toolchain
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: .jmc-toolchain/package-lock.json
+      - name: Install build-time Node packages (KaTeX/MathJax)
+        working-directory: .jmc-toolchain
+        run: npm ci
+      - name: Set up Rust
+        uses: dtolnay/rust-toolchain@stable
+      - name: Cache Cargo build
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: .jmc-toolchain -> target
+      - name: Build jmc
+        working-directory: .jmc-toolchain
+        run: cargo build --release -p jmc-cli
+      - name: Validate content (including drafts)
+        run: ./.jmc-toolchain/target/release/jmc validate .
+      - name: Build published site
+        run: ./.jmc-toolchain/target/release/jmc build . --out dist
+      - name: Render drafts and check their maths and budgets
+        run: ./.jmc-toolchain/target/release/jmc build . --out dist-drafts --include-drafts

@@ -8,7 +8,7 @@ academic_level: undergraduate
 author:
   name: Josophat Makawa & Wonderful Nyasa
   type: editorial
-status: draft
+status: published
 language: en
 description: Preface, dedication and acknowledgements for Worked Examples for Trigonometry and Elementary Calculus.
 order: 0

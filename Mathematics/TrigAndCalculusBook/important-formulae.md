@@ -8,10 +8,10 @@ academic_level: undergraduate
 author:
   name: Josophat Makawa & Wonderful Nyasa
   type: editorial
-status: draft
+status: published
 language: en
 description: A reference sheet of the important trigonometric and calculus formulae used in the book.
-order: 7
+order: 27
 related:
   - mathematics.trigonometry.trigonometry-and-elementary-calculus
 ---
