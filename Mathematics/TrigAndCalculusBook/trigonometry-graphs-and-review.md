@@ -1056,7 +1056,7 @@ In Exercises 147 to 149, graph one cycle of the given functions. State the perio
 
 149. $y = \frac{1}{3}\tan(-2x - \pi) + 1$
 
-Answers on **Page ** (Proving identities questions do not need answers)
+Answers on [Answers to Review Exercises](review-exercise-answers.md) (Proving identities questions do not need answers)
 
 [^1]: These angles are called **Quadrantal angles** because they divide the circle into four equal parts called **Quadrants**. We will use them in solving equations later in this section.
 

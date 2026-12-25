@@ -32,9 +32,9 @@ It is our hope that this book will not only demystify the complexities of trigon
 
 April 2026
 
-*Josophat Makawa Chifundo & Wonderful Brain Nyasa*  
-<josophatmakawa@gmail.com>$\mid$<nyasawonderful01@gmail.com>  
-+265 999 978 828 & +265 980 226 087
+***Josophat Makawa Chifundo & Wonderful Brain Nyasa***
+[josophatmakawa@gmail.com](mailto:josophatmakawa@gmail.com)$\mid$[nyasawonderful01@gmail.com](mailto:nyasawonderful01@gmail.com)  
+[+265 999 978 828](tel:+265999978828) & [+265 980 226 087](tel:+265980226087)
 
 
 ## Dedication
